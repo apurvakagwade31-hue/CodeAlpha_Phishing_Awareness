@@ -1,0 +1,370 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Learn how to identify phishing attacks and stay safe online with CyberSafe.">
+    <title>CyberSafe | Phishing Awareness</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <a href="#home" class="logo">Cyber<span>Safe</span></a>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#learn">About</a>
+        <a href="#types">Attacks</a>
+        <a href="#email-detection">Email Safety</a>
+        <a href="#website-detection">Website Safety</a>
+        <a href="#social-engineering">Social Engineering</a>
+        <a href="#safety">Safety Tips</a>
+        <a href="#quiz">Quiz</a>
+    </nav>
+</header>
+
+<main>
+
+<section id="home" class="hero">
+    <div class="hero-content">
+        <span class="tag">CYBER SECURITY AWARENESS</span>
+        <h1>Stay Smart.<br>Stay Safe <span>Online.</span></h1>
+        <p>
+            Learn how to recognize phishing attacks, identify fake websites,
+            protect your personal information and build safer online habits.
+        </p>
+        <a href="#learn" class="btn">Start Learning</a>
+        <a href="#quiz" class="btn secondary-btn">Take the Quiz</a>
+    </div>
+</section>
+
+<section id="learn">
+    <div class="section-heading">
+        <span class="tag">INTRODUCTION</span>
+        <h2>What is Phishing?</h2>
+        <p>Understand one of the most common cyber threats.</p>
+    </div>
+
+    <div class="info-box">
+        <p>
+            Phishing is a type of cyber attack in which criminals pretend to be
+            trusted people, companies or organizations to trick users into
+            sharing confidential information.
+        </p>
+        <p>
+            Attackers may use fake emails, text messages, phone calls or
+            websites to steal passwords, banking details, OTPs and personal data.
+        </p>
+        <p>
+            Phishing attacks often create fear, urgency or excitement to make
+            people act without checking whether a message is genuine.
+        </p>
+    </div>
+
+    <div class="stats-grid">
+        <div class="stat-card">
+            <h3>01</h3>
+            <p>Recognize suspicious messages</p>
+        </div>
+        <div class="stat-card">
+            <h3>02</h3>
+            <p>Verify links and websites</p>
+        </div>
+        <div class="stat-card">
+            <h3>03</h3>
+            <p>Protect personal information</p>
+        </div>
+    </div>
+</section>
+
+<section id="types" class="dark-section">
+    <div class="section-heading">
+        <span class="tag">COMMON THREATS</span>
+        <h2>Types of Phishing Attacks</h2>
+        <p>Attackers use different methods to target people.</p>
+    </div>
+
+    <div class="card-grid">
+        <div class="card">
+            <div class="card-icon">✉</div>
+            <h3>Email Phishing</h3>
+            <p>Fake emails that appear to come from banks, companies or trusted services to steal sensitive information.</p>
+        </div>
+
+        <div class="card">
+            <div class="card-icon">🎯</div>
+            <h3>Spear Phishing</h3>
+            <p>A targeted attack designed for a specific person or organization using personalized information.</p>
+        </div>
+
+        <div class="card">
+            <div class="card-icon">📱</div>
+            <h3>Smishing</h3>
+            <p>Phishing attacks performed through SMS or text messages containing suspicious links.</p>
+        </div>
+
+        <div class="card">
+            <div class="card-icon">☎</div>
+            <h3>Vishing</h3>
+            <p>Fraudulent phone calls in which attackers pretend to be bank employees or officials.</p>
+        </div>
+
+        <div class="card">
+            <div class="card-icon">🌐</div>
+            <h3>Website Phishing</h3>
+            <p>Fake websites designed to look like genuine websites and collect login or payment details.</p>
+        </div>
+
+        <div class="card">
+            <div class="card-icon">👔</div>
+            <h3>Whaling</h3>
+            <p>Targeted phishing attacks aimed at senior executives or important decision-makers.</p>
+        </div>
+    </div>
+</section>
+
+<section id="email-detection">
+    <div class="section-heading">
+        <span class="tag">EMAIL SECURITY</span>
+        <h2>How to Identify Fake Emails?</h2>
+        <p>Look for warning signs before opening links or attachments.</p>
+    </div>
+
+    <div class="example-box">
+        <h3>📩 Suspicious Email Example</h3>
+        <p><strong>From:</strong> support@example-security.test</p>
+        <p><strong>Subject:</strong> Urgent! Your Account Will Be Blocked</p>
+
+        <div class="email-message">
+            <p>Dear User,</p>
+            <p>Your account will be blocked today.</p>
+            <p>Verify your account immediately to avoid suspension.</p>
+            <p>Thank You,<br>Security Team</p>
+        </div>
+
+        <button onclick="showWarnings()">Identify Warning Signs</button>
+        <div id="warnings" class="result-box"></div>
+    </div>
+
+    <div class="content-block">
+        <h3>Common Warning Signs in Emails</h3>
+        <ul>
+            <li>Unknown or unusual sender email address.</li>
+            <li>Urgent messages that threaten account closure.</li>
+            <li>Spelling mistakes and poor grammar.</li>
+            <li>Unexpected attachments or suspicious links.</li>
+            <li>Requests for passwords, OTPs or banking details.</li>
+            <li>Generic greetings such as "Dear User".</li>
+        </ul>
+    </div>
+</section>
+
+<section id="website-detection" class="dark-section">
+    <div class="section-heading">
+        <span class="tag">WEBSITE SECURITY</span>
+        <h2>How to Identify Fake Websites?</h2>
+        <p>Always check the website address before entering personal details.</p>
+    </div>
+
+    <div class="example-box">
+        <h3>🌐 Website Security Check</h3>
+        <p>Example of a suspicious website address:</p>
+
+        <div class="fake-url">http://secure-login-example.test</div>
+
+        <button onclick="checkWebsite()">Analyze Example Website</button>
+        <div id="website-result" class="result-box"></div>
+    </div>
+
+    <div class="content-block">
+        <h3>Website Safety Checklist</h3>
+        <ul>
+            <li>Check the spelling of the domain name carefully.</li>
+            <li>Look for unusual extra words or characters in the address.</li>
+            <li>Use official websites and trusted bookmarks.</li>
+            <li>Check whether the connection uses HTTPS.</li>
+            <li>Be careful with websites asking for unnecessary personal information.</li>
+        </ul>
+        <p><strong>Important:</strong> HTTPS alone does not prove that a website is genuine. Fake websites can also use HTTPS.</p>
+    </div>
+</section>
+
+<section id="social-engineering">
+    <div class="section-heading">
+        <span class="tag">HUMAN PSYCHOLOGY</span>
+        <h2>Social Engineering Tactics</h2>
+        <p>Attackers manipulate human emotions and trust to obtain confidential information.</p>
+    </div>
+
+    <div class="card-grid">
+        <div class="card">
+            <h3>Impersonation</h3>
+            <p>Attackers pretend to be trusted people, bank employees or government officials.</p>
+        </div>
+
+        <div class="card">
+            <h3>Urgency and Fear</h3>
+            <p>They create panic by saying that an account will be blocked or a payment will fail.</p>
+        </div>
+
+        <div class="card">
+            <h3>Fake Offers</h3>
+            <p>They use fake prizes, discounts and job offers to attract victims.</p>
+        </div>
+
+        <div class="card">
+            <h3>Pretexting</h3>
+            <p>They create a believable but false story to gain someone's trust and information.</p>
+        </div>
+
+        <div class="card">
+            <h3>Baiting</h3>
+            <p>They offer something attractive, such as a free gift or download, to trick users.</p>
+        </div>
+
+        <div class="card">
+            <h3>Trust Manipulation</h3>
+            <p>They build false trust and use it to convince people to reveal confidential information.</p>
+        </div>
+    </div>
+</section>
+
+<section id="scenarios" class="dark-section">
+    <div class="section-heading">
+        <span class="tag">REAL-WORLD SCENARIOS</span>
+        <h2>Common Phishing Scenarios</h2>
+        <p>Learn how phishing attempts may appear in everyday life.</p>
+    </div>
+
+    <div class="scenario-list">
+        <div class="scenario">
+            <h3>🏦 Fake Bank Alert</h3>
+            <p>You receive a message claiming your bank account will be blocked unless you verify your details through a link.</p>
+            <strong>Safety Action:</strong> Contact your bank using its official app or verified phone number.
+        </div>
+
+        <div class="scenario">
+            <h3>📦 Fake Delivery Message</h3>
+            <p>A message says your parcel is delayed and asks you to pay a small fee through an unknown link.</p>
+            <strong>Safety Action:</strong> Check the delivery status on the official courier website.
+        </div>
+
+        <div class="scenario">
+            <h3>💼 Fake Job Offer</h3>
+            <p>You receive an unexpected job offer asking for registration fees or personal banking information.</p>
+            <strong>Safety Action:</strong> Verify the company and never pay suspicious recruitment fees.
+        </div>
+
+        <div class="scenario">
+            <h3>🎁 Fake Prize Message</h3>
+            <p>A message claims you have won a prize but asks for your OTP or payment details to receive it.</p>
+            <strong>Safety Action:</strong> Do not share OTPs or sensitive information to claim unexpected prizes.
+        </div>
+    </div>
+</section>
+
+<section id="safety">
+    <div class="section-heading">
+        <span class="tag">PROTECTION GUIDE</span>
+        <h2>How to Stay Safe Online</h2>
+        <p>Follow these best practices to protect yourself from phishing.</p>
+    </div>
+
+    <div class="card-grid">
+        <div class="card">
+            <h3>🔐 Strong Passwords</h3>
+            <p>Use long, unique passwords for different accounts. Consider using a trusted password manager.</p>
+        </div>
+
+        <div class="card">
+            <h3>🔎 Verify Links</h3>
+            <p>Check the sender and website address before clicking unknown links.</p>
+        </div>
+
+        <div class="card">
+            <h3>🔒 Protect Your OTP</h3>
+            <p>Never share your OTP, PIN or password with anyone.</p>
+        </div>
+
+        <div class="card">
+            <h3>🛡 Two-Factor Authentication</h3>
+            <p>Enable multi-factor authentication to add another layer of account security.</p>
+        </div>
+
+        <div class="card">
+            <h3>🔄 Update Software</h3>
+            <p>Keep your operating system, browser and security software updated.</p>
+        </div>
+
+        <div class="card">
+            <h3>🚫 Report Suspicious Messages</h3>
+            <p>Report phishing emails and messages to the relevant service or authority.</p>
+        </div>
+    </div>
+</section>
+
+<section id="after-attack" class="dark-section">
+    <div class="section-heading">
+        <span class="tag">EMERGENCY GUIDE</span>
+        <h2>What If You Clicked a Phishing Link?</h2>
+        <p>Take action quickly if you think your information has been exposed.</p>
+    </div>
+
+    <div class="content-block">
+        <ol>
+            <li>Stop interacting with the suspicious website or message.</li>
+            <li>Do not enter any more personal or banking information.</li>
+            <li>If you shared a password, change it immediately using the official website or app.</li>
+            <li>Contact your bank immediately if financial details or payments are involved.</li>
+            <li>Enable multi-factor authentication and review account activity.</li>
+            <li>Run a security scan if you downloaded a suspicious file.</li>
+            <li>Report cyber financial fraud in India by calling 1930 or visiting the official National Cyber Crime Reporting Portal at cybercrime.gov.in.</li>
+        </ol>
+    </div>
+</section>
+
+<section id="quiz">
+    <div class="section-heading">
+        <span class="tag">TEST YOUR KNOWLEDGE</span>
+        <h2>Cyber Security Quiz</h2>
+        <p>Answer 10 questions and test your phishing awareness.</p>
+    </div>
+
+    <div class="quiz-card">
+        <div class="quiz-top">
+            <span id="question-count">Question 0 of 10</span>
+            <span id="score-display">Score: 0</span>
+        </div>
+
+        <div class="progress-track">
+            <div id="progress-bar"></div>
+        </div>
+
+        <div id="quiz-area">
+            <h3>Are you ready to test your knowledge?</h3>
+            <p>Complete all 10 questions to see your final score.</p>
+            <button onclick="startQuiz()">Start Quiz</button>
+        </div>
+    </div>
+</section>
+
+<section class="final-message">
+    <h2>Think Before You Click!</h2>
+    <p>Your online safety starts with awareness. Stay alert, verify information and protect your digital identity.</p>
+    <a href="#home" class="btn">Back to Top</a>
+</section>
+
+</main>
+
+<footer>
+    <h2>Cyber<span>Safe</span></h2>
+    <p>Phishing Awareness and Cyber Security Learning Project</p>
+    <p>Created for CodeAlpha Cyber Security Internship</p>
+    <p class="copyright">© 2026 CyberSafe. Educational Awareness Project.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
